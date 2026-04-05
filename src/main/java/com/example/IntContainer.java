@@ -17,4 +17,11 @@ public class IntContainer {
         }
         data[size++] = value;
     }
+
+    public int get(int index) {
+        if (index < 0 || index >= size) {
+            throw new IndexOutOfBoundsException();
+        }
+        return data[index];
+    }
 }
