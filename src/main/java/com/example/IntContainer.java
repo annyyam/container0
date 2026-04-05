@@ -8,4 +8,13 @@ public class IntContainer {
         data = new int[10];
         size = 0;
     }
+
+    public void add(int value) {
+        if (size == data.length) {
+            int[] newData = new int[data.length * 2];
+            System.arraycopy(data, 0, newData, 0, data.length);
+            data = newData;
+        }
+        data[size++] = value;
+    }
 }
