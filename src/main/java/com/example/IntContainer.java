@@ -24,4 +24,12 @@ public class IntContainer {
         }
         return data[index];
     }
+
+    public void remove(int index) {
+        if (index < 0 || index >= size) {
+            throw new IndexOutOfBoundsException();
+        }
+        System.arraycopy(data, index + 1, data, index, size - index - 1);
+        size--;
+    }
 }
