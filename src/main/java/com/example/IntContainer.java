@@ -32,4 +32,8 @@ public class IntContainer {
         System.arraycopy(data, index + 1, data, index, size - index - 1);
         size--;
     }
+
+    public int size() {
+        return size;
+    }
 }
